@@ -67,8 +67,6 @@
 - page_type: components
   variables:
     power: "{{ states('sensor') }}"
-    storage: "{{ states('sensor') }}" #percentage
-    discharge: "{{ states('sensor') }}"
     powerhousetotal: "{{ states('sensor') }}"
     gridpower: "{{ states('sensor') }}"
     time: "{{ now().strftime('%H:%M') }}"
